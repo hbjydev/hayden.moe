@@ -4,16 +4,12 @@
   "type": "module",
   "scripts": {
     "build": "astro build",
-    "deploy": "wrangler deploy",
     "dev": "astro dev",
-    "lint": "eslint --ignore-path .gitignore --cache --cache-location ./node_modules/.cache/eslint .",
-    "start": "wrangler dev",
-    "typegen": "wrangler types"
+    "lint": "eslint --ignore-path .gitignore --cache --cache-location ./node_modules/.cache/eslint ."
   },
   "dependencies": {
     "@astrojs/markdown-remark": "7.3.10",
     "@astrojs/rss": "^4.0.19",
-    "@atproto/api": "^0.32.0",
     "@fontsource/geist-mono": "^5.1.0",
     "astro": "7.4.13",
     "feed": "^6.0.0",
@@ -27,7 +23,6 @@
     "@tailwindcss/postcss": "^4.0.0",
     "@tailwindcss/typography": "^0.5.15",
     "@tailwindcss/vite": "^4.1.11",
-    "@types/bun": "^1.2.19",
     "@types/sanitize-html": "^2.16.2",
     "@typescript-eslint/eslint-plugin": "^8.38.0",
     "@typescript-eslint/parser": "^8.38.0",
@@ -36,8 +31,7 @@
     "eslint-plugin-import": "^2.31.0",
     "postcss": "^8.4.49",
     "tailwindcss": "^4.0.0",
-    "typescript": "^7.0.0",
-    "wrangler": "4"
+    "typescript": "^7.0.0"
   },
   "engines": {
     "node": ">=20.0.0"
