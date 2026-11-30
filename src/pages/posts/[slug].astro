@@ -1,6 +1,5 @@
 ---
 import { getCollection, render } from 'astro:content';
-import IconButton from '~/components/icon-button.astro';
 import PageTitle from '~/components/page-title.astro';
 import Shell from '~/layouts/shell.astro';
 
@@ -19,7 +18,14 @@ const { Content } = await render(post);
 <Shell title={`hayden@web ~/posts/${post.data.title}`} wide>
   <PageTitle title={post.data.title} description={post.data.description} />
 
-  <div class="prose max-w-2xl w-full mx-auto py-5 px-4">
+  <div class={`
+    prose
+    max-w-2xl w-full
+    mx-auto py-5 px-4
+    tracking-tight leading-8
+    prose-headings:mt-16 prose-headings:mb-8
+    prose-code:bg-base02 prose-code:p-1 prose-pre:prose-code:bg-base00
+  `.replaceAll(/\n    /g, ' ').trim()}>
     <Content />
   </div>
 </Shell>
