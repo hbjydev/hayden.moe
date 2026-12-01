@@ -46,52 +46,6 @@
   }
 }
 
-@utility prose {
-  color: var(--color-white) !important;
-
-  strong { color: var(--color-blue) !important }
-
-  a { color: var(--color-pink) }
-
-  h1, h2, h3, h4, h5, h6 {
-    color: var(--color-white);
-    font-size: 1em;
-    &::before { color: var(--color-subtle); }
-  }
-
-  h1::before { content: '# ' / '' !important; }
-  h2::before { content: '## ' / '' !important; }
-  h3::before { content: '### ' / '' !important; }
-  h4::before { content: '#### ' / '' !important; }
-  h5::before { content: '##### ' / '' !important; }
-  h6::before { content: '###### ' / '' !important; }
-
-  hr {
-    border-color: var(--color-line);
-    width: 100%;
-    margin: 2em 0;
-  }
-
-  blockquote {
-    color: var(--color-blue);
-    border-inline-start-color: var(--color-subtle);
-    font-style: normal
-    & p { color: var(--color-base04) }
-  }
-
-  pre {
-    background-color: var(--color-base00);
-    border: 1px solid var(--color-base02);
-    border-radius: 0;
-  }
-
-  code {
-    color: var(--color-base0E);
-    &::before { content: "" !important }
-    &::after { content: "" !important }
-  }
-}
-
 @layer base {
   *,
   ::after,
