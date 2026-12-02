@@ -1,4 +1,6 @@
 ---
+import Icon from './icon.astro';
+
 interface Props {
   icon: string;
   href: string;
@@ -8,5 +10,5 @@ const { icon, href, title } = Astro.props;
 ---
 
 <a href={href} class="flex items-center justify-center w-8 h-8 bg-base0E text-black hover:bg-base09 hover:cursor-pointer" title={title}>
-  <i class={`pixelart-icons-font-${icon} text-[18px]!`} />
+  <Icon icon={icon} class="text-[18px]!" />
 </a>

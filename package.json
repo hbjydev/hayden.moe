@@ -15,6 +15,7 @@
     "feed": "^6.0.0",
     "isbot": "^5.1.17",
     "markdown-it": "^15.0.3",
+    "octokit": "^5.0.5",
     "pixelarticons": "^2.4.2",
     "sanitize-html": "^2.18.2",
     "shiki": "^4.0.0"

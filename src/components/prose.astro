@@ -38,6 +38,6 @@ const { class: className } = Astro.props as ProseProps;
   prose-pre:prose-code:before:content-[''] prose-pre:prose-code:after:content-['']
 
   ${className}
-`.replaceAll(/\n    /g, ' ').trim()}>
+`.replaceAll(/\n+  /g, ' ').trim()}>
   <slot />
 </div>

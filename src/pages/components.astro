@@ -1,0 +1,28 @@
+---
+import PageTitle from '~/components/page-title.astro';
+import Shell from '../layouts/shell.astro';
+import GithubRepo from '~/components/github-repo.astro';
+import Prose from '~/components/prose.astro';
+---
+
+<Shell title="hayden@web ~/about" wide>
+  <PageTitle title="Components" description="My components set" />
+
+  <Prose class="max-w-2xl mx-auto px-4 py-5">
+    <p>
+      I have a few components that I use across my site, and some of them are
+      even reusable! This page is a showcase of those components, and a place
+      to see them in action.
+    </p>
+
+    <h2>Github Repo</h2>
+
+    <p>
+      The Github Repo component is a simple component that displays information
+      about a Github repository. It uses the Github API to fetch the data, and
+      displays it in a nice card format. You can see it in action below:
+    </p>
+
+    <GithubRepo repo="hbjydev/phoebe" />
+  </Prose>
+</Shell>

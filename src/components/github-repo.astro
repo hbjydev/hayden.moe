@@ -1,0 +1,32 @@
+---
+import { getRepo } from '~/lib/github';
+import Icon from './icon.astro';
+
+interface Props {
+  repo: string;
+}
+const { repo } = Astro.props;
+
+const data = await getRepo(repo);
+---
+
+<a
+  class="flex flex-col gap-2 border border-line p-4 not-prose"
+  href={data.htmlUrl}
+  target="_blank"
+>
+  <span class="font-bold text-pink">
+    {data.fullName}
+  </span>
+  <p class="text-sm text-muted">{data.description}</p>
+  <div class="flex items-center gap-4 text-sm text-muted">
+    <span class="flex items-center gap-2">
+      <Icon icon="star" class="text-base!" />
+      {data.stars}
+    </span>
+    <span class="flex items-center gap-2">
+      <Icon icon="eye" class="text-base!" />
+      {data.watchers}
+    </span>
+  </div>
+</a>
