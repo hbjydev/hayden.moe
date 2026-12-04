@@ -45,34 +45,34 @@ signer = "sigstore-oidc:https://github.com/aubepkg/aube/.github/workflows/releas
 repository_ids = { repository = "1214542327" }
 
 [[tools.awscli]]
-version = "2.42.7"
+version = "2.43.3"
 backend = "aqua:aws/aws-cli"
-specifiers = ["2.42.7"]
+specifiers = ["2.43.3"]
 unsupported_platforms = ["windows-x64"]
 
 [tools.awscli."platforms.linux-arm64"]
-checksum = "sha256:6258377c4517a9c8faee3df3402f3b7573288576be32676cebf84faa6720dc73"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.42.7.zip"
+checksum = "sha256:e73c277e4e1f3e374092915ab9eaff6622578fae64ea4bb27dbdf073acf20ca7"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.3.zip"
 
 [tools.awscli."platforms.linux-arm64-musl"]
-checksum = "sha256:6258377c4517a9c8faee3df3402f3b7573288576be32676cebf84faa6720dc73"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.42.7.zip"
+checksum = "sha256:e73c277e4e1f3e374092915ab9eaff6622578fae64ea4bb27dbdf073acf20ca7"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.3.zip"
 
 [tools.awscli."platforms.linux-x64"]
-checksum = "sha256:cee18910517b04198a454cc23c52c17181974f90f22a04b02b7d01d7935227ec"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.42.7.zip"
+checksum = "sha256:9308a3d27aa5f34985ed59ff79bfd29b5378d407eee9d507f86e8f8da5a17919"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.3.zip"
 
 [tools.awscli."platforms.linux-x64-musl"]
-checksum = "sha256:cee18910517b04198a454cc23c52c17181974f90f22a04b02b7d01d7935227ec"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.42.7.zip"
+checksum = "sha256:9308a3d27aa5f34985ed59ff79bfd29b5378d407eee9d507f86e8f8da5a17919"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.3.zip"
 
 [tools.awscli."platforms.macos-arm64"]
-checksum = "sha256:eecb835fd54fccbfd1d89318b9674f41b2d4c1d9657562d749666732af1bbbe7"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.42.7.pkg"
+checksum = "sha256:b71cb83e77382ae06700840a2ee647550637d437e0b42a72ddb2c4769000d20a"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.43.3.pkg"
 
 [tools.awscli."platforms.macos-x64"]
-checksum = "sha256:eecb835fd54fccbfd1d89318b9674f41b2d4c1d9657562d749666732af1bbbe7"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.42.7.pkg"
+checksum = "sha256:b71cb83e77382ae06700840a2ee647550637d437e0b42a72ddb2c4769000d20a"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.43.3.pkg"
 
 [[tools.fnox]]
 version = "1.50.0"
